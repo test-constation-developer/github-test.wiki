@@ -1,2 +1,2 @@
 Yinelenen bir sayfa içeriğinin okuyucunun dikkatini dağıttığı bilinen bir gerçektir.
-[Read more!](https://tr.lipsum.com/)!
+[Read more!](https://tr.lipsum.com/)
